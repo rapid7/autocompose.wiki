@@ -1,0 +1,1 @@
+Autocompose templates can remove boiler plate 
