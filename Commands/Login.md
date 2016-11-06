@@ -17,7 +17,7 @@ Login Succeeded. You can can push to and pull from "https://<aws-account-id>.dkr
 user@computer:~$ 
 ```
 
-where <aws-account-id> will be replaced with the AWS account id of your AWS account.
+where `<aws-account-id>` will be replaced with the AWS account id of your AWS account.
 
 After logging in, you will be able to push and pull from your ECR Docker registry.
 Many autocompose commands require logging in first. It is recommended that you log in before using autocompose.
