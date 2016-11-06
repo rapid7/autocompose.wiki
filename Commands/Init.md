@@ -8,6 +8,8 @@ Note that the `autocompose init` command should be sourced and not executed dire
 This is so it can adjust environment variables in your current shell.
 Running autocompose directly will set up as much as it can, but BASH autocompletion will not work.
 
+### Example
+
 Here is what it looks like when you run `autocompose init` directly:
 ```
 user@computer:~$ autocompose init

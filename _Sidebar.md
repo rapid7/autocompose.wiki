@@ -8,10 +8,10 @@
   * [Clean-Networks](https://github.com/rapid7/docker-autocompose/wiki/Clean-Networks)
   * [Build](https://github.com/rapid7/docker-autocompose/wiki/Build)
   * [Push](https://github.com/rapid7/docker-autocompose/wiki/Push)
+  * [Compose](https://github.com/rapid7/docker-autocompose/wiki/Compose)
   * [Up](https://github.com/rapid7/docker-autocompose/wiki/Up)
 * [Configuration](https://github.com/rapid7/docker-autocompose/wiki/Configuration)
   * [Compose Services](https://github.com/rapid7/docker-autocompose/wiki/ComposeServices)
   * [Docker Image Recipes](https://github.com/rapid7/docker-autocompose/wiki/DockerImageRecipes)
   * [Compose Templates](https://github.com/rapid7/docker-autocompose/wiki/ComposeTemplates)
   * [Scenarios](https://github.com/rapid7/docker-autocompose/wiki/Scenarios)
-
