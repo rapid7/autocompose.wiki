@@ -1,10 +1,10 @@
 This command uses your AWS profile to log into ECR.
 
-# Prerequisites
+### Prerequisites
 
 Make sure your AWS profile is set with the environment variable `AWS_PROFILE`.
 
-# Example
+### Example
 
 A successful login should look like this. 
 
