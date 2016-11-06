@@ -57,7 +57,7 @@ where `service-name` is the name of your current directory, `version` is the val
 
 ### Example
 
-In this example, 
+Here is an example execution of the `autocompose build` command:
 
 ```
 user@computer:~/apps/example$ autocompose build
@@ -102,7 +102,7 @@ In this example:
 6. The copied files are removed
 7. The image is tagged to the repository
 
-Afterwards:
+Afterwards, a `docker images` command will show that the image exists and has been tagged appropriately:
 
 ```
 user@computer:~/apps/example$ docker images
@@ -114,4 +114,3 @@ example                                                    latest              b
 ubuntu                                                     latest              f753707788c5        3 weeks ago         127.2 MB
 user@computer:~/apps/example$
 ```
-
