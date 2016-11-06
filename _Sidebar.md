@@ -5,6 +5,7 @@
   * [Login](https://github.com/rapid7/docker-autocompose/wiki/Login)
   * [Clean-Containers](https://github.com/rapid7/docker-autocompose/wiki/Clean-Containers)
   * [Clean-Images](https://github.com/rapid7/docker-autocompose/wiki/Clean-Images)
+  * [Clean-Networks](https://github.com/rapid7/docker-autocompose/wiki/Clean-Networks)
   * [Build](https://github.com/rapid7/docker-autocompose/wiki/Build)
   * [Push](https://github.com/rapid7/docker-autocompose/wiki/Push)
   * [Up](https://github.com/rapid7/docker-autocompose/wiki/Up)
