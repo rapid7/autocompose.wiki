@@ -7,12 +7,12 @@ The `autocompose build` can make building Docker images easy. Similar work can b
 ### Steps
 The `autocompose build` command has a few steps:
 
-1. Look up the service configuration.
+1. Look up the service configuration file `autocompose.yml`
 2. Read the `autocompose-image` and `autocompose-build-version` keys from `autocompose.yml`
-3. Recursively copies all files from the image directory to your current working directory.
+3. Recursively copies all files from the `autocompose-image` directory to your current working directory.
 4. Looks for and execute `./Dockerfile.sh`.
 5. Calls `docker build .`
-6. Tags the resulting image.
+6. Tags the resulting image using ECR repository and `autocompose-build-version`.
 
 #### 1. Look for the service configuration.
 
