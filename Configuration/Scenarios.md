@@ -1,4 +1,4 @@
-Simply put, a `scenario` is just a use-case. Every scenario is stored as a sub-sirectory under the `scenario` folder.
+Simply put, a `scenario` is just a use-case. Every scenario is stored as a sub-directory under the `scenario` folder.
 
 For example, the scenario `foo` would be stored in:
 `./scenarios/foo/scenario.yml`
