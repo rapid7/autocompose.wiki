@@ -9,6 +9,8 @@ Each `scenario.yml` file has three keys:
 * `before-scripts` - A list of scripts to execute before starting the services
 * `after-scripts` - A list of scripts to execute after starting the services
 
+### Example
+
 An example scenario.yml might be:
 ```
 services:

@@ -1,6 +1,11 @@
 The `autocompose clean-images` command removes all Docker images on your machine.
 It does not remove the images for any currently running containers.
 
+### Usage
+```
+autocompose clean-images
+```
+
 ### Example
 
 If your machine had these containers:

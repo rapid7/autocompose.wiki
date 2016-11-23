@@ -1,5 +1,10 @@
 The `autocompose clean-networks` command removes all Docker networks on your machine, except the standard Docker networks which cannot be removed.
 
+### Usage
+```
+autocompose clean-networks
+```
+
 The three default Docker networks `bridge`, `host`, and `none` are not removed.
 The `autocompose clean-networks` command does not remove any Docker networks which have any running containers in them.
 

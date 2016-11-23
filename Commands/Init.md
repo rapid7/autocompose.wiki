@@ -1,4 +1,10 @@
 The `autocompose init` command performs some useful initialization which makes autocompose easier to use.
+
+### Usage:
+```
+source autocompose init
+```
+
 It is highly recommended that you initialize autocompose in your `~/.bashrc` file.
 ```
 echo 'source autocompose init' >> ~/.bashrc
@@ -6,7 +12,7 @@ echo 'source autocompose init' >> ~/.bashrc
 
 Note that the `autocompose init` command should be sourced and not executed directly.
 This is so it can adjust environment variables in your current shell.
-Running autocompose directly will set up as much as it can, but BASH autocompletion will not work.
+Running autocompose directly will not set up BASH autocompletion.
 
 ### Example
 
@@ -24,7 +30,7 @@ user@computer:~$ source autocompose init
 user@computer:~$ 
 ```
 
-### BASH completion
-The `autocompose init` command sets up BASH autocompletion. Not only are
+### Bash completion
+The `autocompose init` command sets up Bash autocompletion. Not only are
 the different autocompose commands auto-completed, but also autocompose
 services and scenarios are also auto-completed.

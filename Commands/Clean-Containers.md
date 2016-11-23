@@ -1,5 +1,12 @@
 The `autocompose clean-containers` command removes all running and stopped Docker containers on your machine.
 
+### Usage
+```
+autocompose clean-containers
+```
+
+### Example
+
 The following output shows the output of running `autocompose clean-containers` when there are running containers.
 
 ```

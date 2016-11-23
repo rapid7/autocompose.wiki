@@ -1,5 +1,10 @@
 The `autocompose path` command prints out each autocompose config directory on your `AUTOCOMPOSE_PATH`
 
+### Usage
+```
+autocompose path
+```
+
 ### Example
 
 ```

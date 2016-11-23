@@ -4,6 +4,11 @@ This command uses your AWS profile to log into ECR.
 
 Make sure your AWS profile is set with the environment variable `AWS_PROFILE`.
 
+### Usage
+```
+autocompose login
+```
+
 ### Example
 
 A successful login should look like this. 
