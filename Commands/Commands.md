@@ -1,5 +1,3 @@
-# Commands
-
 Autocompose has the following commands:
 
 * [`autocompose init`](https://github.com/rapid7/docker-autocompose/wiki/Init) - Sets up autocompose. Should be sourced.
