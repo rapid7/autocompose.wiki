@@ -1,5 +1,4 @@
 * [Home](https://github.com/rapid7/docker-autocompose/wiki)
-* [Getting Started](https://github.com/rapid7/docker-autocompose/wiki/GettingStarted)
 * [Commands](https://github.com/rapid7/docker-autocompose/wiki/Commands)
   * [Init](https://github.com/rapid7/docker-autocompose/wiki/Init)
   * [Login](https://github.com/rapid7/docker-autocompose/wiki/Login)
