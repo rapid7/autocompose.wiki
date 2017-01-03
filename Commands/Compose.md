@@ -12,8 +12,9 @@ The `autocompose compose` command takes one or more scenarios and/or services fr
 
 1. Get all services from the given scenarios
 2. Add `autocompose-template`s to services
-3. Apply any template variables
-4. Print a docker-compose file to stdout
+3. Get the docker-compose.yml file for the scenario, if it exists.
+4. Apply any template variables
+5. Print a docker-compose file to stdout
 
 #### 1. Get all services from the given scenarios
 
