@@ -14,7 +14,5 @@ In each autocompose path directory, the following sub folders must exist:
  - [`services`](https://github.com/rapid7/docker-autocompose/wiki/Services) - Every service exists here
  - [`scenarios`](https://github.com/rapid7/docker-autocompose/wiki/Scenarios) - These are use-cases for launching services
  - [`templates`](https://github.com/rapid7/docker-autocompose/wiki/Templates) - Configuration to be applied to services when building docker-compose files
- - [`environments`](https://github.com/rapid7/docker-autocompose/wiki/Environments) - Docker environment files
- - [`scripts`](https://github.com/rapid7/docker-autocompose/wiki/Scripts) - Bash scripts for executing before and after launching services
 
 In addition, [`autocompose variables`](https://github.com/rapid7/docker-autocompose/wiki/Variables) allow for coolness.

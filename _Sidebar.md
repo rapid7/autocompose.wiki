@@ -15,5 +15,3 @@
   * [Scenarios](https://github.com/rapid7/docker-autocompose/wiki/Scenarios)
   * [Templates](https://github.com/rapid7/docker-autocompose/wiki/Templates)
   * [Images](https://github.com/rapid7/docker-autocompose/wiki/Images)
-  * [Scripts](https://github.com/rapid7/docker-autocompose/wiki/Scripts)
-  * [Environments](https://github.com/rapid7/docker-autocompose/wiki/Environments)
