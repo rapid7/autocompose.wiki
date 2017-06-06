@@ -4,7 +4,6 @@
   * [Login](https://github.com/rapid7/docker-autocompose/wiki/Login)
   * [Path](https://github.com/rapid7/docker-autocompose/wiki/Path)
   * [Compose](https://github.com/rapid7/docker-autocompose/wiki/Compose)
-  * [Up](https://github.com/rapid7/docker-autocompose/wiki/Up)
   * [Build](https://github.com/rapid7/docker-autocompose/wiki/Build)
   * [Push](https://github.com/rapid7/docker-autocompose/wiki/Push)
   * [Clean-Containers](https://github.com/rapid7/docker-autocompose/wiki/Clean-Containers)
